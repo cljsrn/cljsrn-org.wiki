@@ -1,4 +1,4 @@
-- React Native is quite a new an unstable. Expect things to break often
+- React Native is quite a new and unstable. Expect things to break often
 - The tooling for Clojurescript mostly tries to keep up with React Native changes but expect some lag behind for some of the latest changes
 - Most Clojurescript repos are made with browsers in mind. Expect failures when trying some libraries
 - Testing is an ongoing development. Most of it is made of custom solutions for pure functions that contain only logic not UI. An approach which is independent of framework is [AWS device farm](https://aws.amazon.com/es/device-farm/)
