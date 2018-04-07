@@ -2,7 +2,7 @@ Even though code size may not be a huge issue with mobile apps, advanced compila
 
 The topics discussed at [Advanced Compilation](https://clojurescript.org/reference/advanced-compilation) are applicable.
 
-Simply including ['react-native-externs'](https://github.com/mfikes/react-native-externs) as a dependency can cover React Native itself, but you need to be sure to deal with the name shortening that may occur for other 3rd party components you might be using.
+Simply including [`react-native-externs`](https://github.com/mfikes/react-native-externs) as a dependency can cover React Native itself, but you need to be sure to deal with the name shortening that may occur for other 3rd party components you might be using.
 
 Tips suggested by @jeaye (in Slack) to avoid the externs problem of Clojurescript.
 
