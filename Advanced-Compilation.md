@@ -1,4 +1,6 @@
-Even though code size may not be a huge issue with mobile apps, advanced compilation can reduce launch latency, especially on older devices. For example, timings on an iPad 2 for a ClojureScript + React Native app compiled with `:simple` result in 3-second launch latency, while `:advanced` reduces this to 2 seconds. 
+Even though code size may not be a huge issue with mobile apps, advanced compilation can reduce launch latency, especially on older devices. For example, timings on an iPad 2 for a ClojureScript + React Native app compiled with `:simple` result in 3-second launch latency, while `:advanced` reduces this to 2 seconds.
+
+If you decide to use `:advanced`, you may need to adjust the heap size for the React Native packager. 
 
 The topics discussed at [Advanced Compilation](https://clojurescript.org/reference/advanced-compilation) are applicable.
 
