@@ -6,7 +6,7 @@ Simply including [`react-native-externs`](https://github.com/mfikes/react-native
 
 Tips suggested by @jeaye (in Slack) to avoid the externs problem of Clojurescript.
 
-1. Use [cljs-oops](https://github.com/binaryage/cljs-oops)
+1. If you'd prefer not to use externs files, you can either use the facilities in `goog.object`, such as [`goog.object/get`](https://google.github.io/closure-library/api/goog.object.html#get), [`goog.object/set`](https://google.github.io/closure-library/api/goog.object.html#set), and [goog.object/getValueByKeys](https://google.github.io/closure-library/api/goog.object.html#getValueByKeys), or you can use the [cljs-oops](https://github.com/binaryage/cljs-oops) library.
 2. Enable `:infer-externs`
 
 The `cljs-oops` has a very good introduction on the benefits of using it instead of clojurescript native `.-` field access operator
